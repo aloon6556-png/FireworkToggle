@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fireworktoggle",
+  "version": "${version}",
+  "name": "Firework Toggle",
+  "description": "Turns firework particles on and off. Press J, or use the switch in OneConfig.",
+  "environment": "client",
+  "entrypoints": { "client-init": ["fireworktoggle.FireworkToggle"] },
+  "mixins": ["fireworktoggle.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18",
+    "minecraft": "1.8.9",
+    "osl-entrypoints": ">=0.6.0",
+    "osl-keybinds": ">=0.3.0",
+    "osl-lifecycle-events": ">=0.6.0"
+  },
+  "suggests": { "oneconfig": ">=1.8.0" }
+}
